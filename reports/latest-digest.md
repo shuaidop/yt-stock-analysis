@@ -1,4 +1,4 @@
-# Stock-market YouTube digest — 2026-11-21
+# Stock-market YouTube digest — 2026-11-24
 
 0 of 0 videos analysed · 0 combined views · est. cost $0.00
 
